@@ -1,0 +1,174 @@
+body {
+    background-color: black;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: white;
+    text-align: center
+}
+
+h4 {
+    color: white;
+    text-align: center
+}
+
+h5 {
+    color: white;
+    text-align: center
+}
+
+p {
+    font-size: 18px;
+    color: #ffffff
+}
+
+ul {
+    font-size: 20px;
+    color: #ffffff
+}
+
+.my-button {
+    /* Основной вид */
+    display: inline-block;       /* Чтобы работали отступы */
+    padding: 15px 30px;          /* Внутренние отступы (высота и ширина) */
+    background-color: #ffffff;   /* Фирменный синий цвет Google */
+    color: rgb(0, 0, 0);                /* Цвет текста */
+    text-decoration: none;       /* Убираем нижнее подчеркивание */
+    border-radius: 50px;         /* Сильно скругляем углы (овальная кнопка) */
+    font-weight: bold;           /* Жирный шрифт */
+    font-family: Arial, sans-serif;
+    transition: 0.3s;            /* Плавность при наведении */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2); /* Легкая тень */
+}
+
+/* Эффект при наведении курсора */
+.my-button:hover {
+    background-color: #000000;   /* Чуть темнее при наведении */
+    color: white;
+    transform: translateY(-5px); /* Кнопка слегка «подпрыгивает» */
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3); /* Тень становится больше */
+}
+
+/* Эффект при нажатии */
+.my-button:active {
+    transform: translateY(0);    /* Возвращается на место */
+}
+
+.avatar {
+    width: 250px;          /* Ширина */
+    height: 250px;         /* Высота (должна быть такой же) */
+    object-fit: cover;     /* Чтобы фото не сплющилось, а обрезалось под круг */
+    border-radius: 50%;    /* Делает картинку идеально круглой */
+    border: 4px solid #fff; /* Белая рамка вокруг */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1); /* Легкая тень */
+    margin-bottom: 15px;   /* Отступ от имени вниз */
+}
+
+.card {
+    margin-top: 50px;
+}
+
+.email {
+    background-color: black;
+    color: white;
+    cursor: text;
+    user-select: all;
+}
+
+.footer {
+    margin-top: 30px;
+    padding-bottom: 20px;
+    text-align: center;
+    color: white;
+    font-size: 14px;
+    width: 100%;
+}
+
+/* Описываем саму анимацию под названием 'appearance' */
+@keyframes appearance {
+    from {
+        opacity: 0;            /* Полностью прозрачный */
+        transform: translateY(30px); /* Смещен вниз на 30 пикселей */
+    }
+    to {
+        opacity: 1;            /* Полностью видимый */
+        transform: translateY(0);    /* Возвращается на свое место */
+    }
+}
+
+.card {
+    /* Твои старые стили (background, padding и т.д.) */
+    
+    animation: appearance 1s ease-out; /* Название, длительность 1 сек, плавный финиш */
+}
+
+/* Делаем заголовок чуть медленнее */
+h1 {
+    animation: appearance 1s ease-out 0.3s backwards; 
+}
+
+/* Делаем блок с кнопками еще позже */
+.links {
+    animation: appearance 1s ease-out 0.6s backwards;
+}
+
+.section {
+    margin: 20px 0;
+    text-align: left;
+    border-top: 1px solid white;
+    padding-top: 10px;
+}
+
+.section h3 {
+    font-size: 18px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.section p {
+    font-size: 15px;
+    color: gray;
+    line-height: 1.5;
+}
+
+.tags {
+    display:flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tag {
+    background: white;
+    color: black;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.tag:hover {
+    background: black;
+    color: white;
+    cursor: default;
+}
+
+.os-page-btn {
+    display: inline-block;    /* Чтобы работали отступы */
+    background-color: white;  /* Белый фон */
+    color: black;             /* Черный текст */
+    padding: 5px 15px;        /* Отступы внутри */
+    border-radius: 20px;      /* Скругление */
+    text-decoration: none;    /* Убираем подчеркивание */
+    font-weight: bold;        /* Жирный шрифт */
+    font-size: 14px;          /* Размер как у языков */
+    transition: 0.3s;         /* Плавность при наведении */
+}
+
+/* Эффект при наведении, чтобы было понятно, что это кнопка */
+.os-page-btn:hover {
+    background-color: #ddd;   /* Чуть сереет при наведении */
+    transform: scale(1.05);   /* Слегка увеличивается */
+}
